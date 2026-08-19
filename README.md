@@ -5,3 +5,9 @@
 ```bash
 dsh plugin add github:uckkk/dsh-weekday-name
 ```
+
+## 安装
+
+```bash
+dsh plugin add github:uckkk/dsh-weekday-name
+```
