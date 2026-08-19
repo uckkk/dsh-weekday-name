@@ -1,0 +1,7 @@
+# dsh-weekday-name · 星期名称
+
+纯 Node 实现，无网络依赖。
+
+```bash
+dsh plugin add github:uckkk/dsh-weekday-name
+```
