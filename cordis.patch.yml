@@ -1,0 +1,3 @@
+- insert:
+    - id: weekday-name
+      name: 'dsh-weekday-name'
